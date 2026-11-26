@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EggPoint | Egg Food Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">🥚 EggPoint</a>
+  <nav>
+    <a href="#home" data-en="Home" data-hi="होम">Home</a>
+    <a href="#menu" data-en="Menu" data-hi="मेन्यू">Menu</a>
+    <a href="#dashboard" data-en="Dashboard" data-hi="डैशबोर्ड">Dashboard</a>
+    <a href="#cart" data-en="Cart" data-hi="कार्ट">Cart</a>
+  </nav>
+  <button id="language-btn">हिंदी</button>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <span class="tag">FRESH • TASTY • HEALTHY</span>
+    <h1 data-en="Welcome to EggPoint" data-hi="EggPoint में आपका स्वागत है">Welcome to EggPoint</h1>
+    <p data-en="Delicious egg food, made fresh for you." data-hi="आपके लिए ताजा और स्वादिष्ट अंडे का खाना।">Delicious egg food, made fresh for you.</p>
+    <a href="#menu" class="main-btn" data-en="Explore Menu" data-hi="मेन्यू देखें">Explore Menu</a>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <h2 data-en="Our Special Egg Menu" data-hi="हमारा खास अंडा मेन्यू">Our Special Egg Menu</h2>
+  <p class="section-sub" data-en="Choose your favourite egg dish" data-hi="अपनी पसंद का अंडा चुनें">Choose your favourite egg dish</p>
+
+  <div class="search-box">
+    <input id="search-input" type="text" placeholder="Search food...">
+    <button id="search-btn">Search</button>
+    <button id="voice-btn">🎤</button>
+  </div>
+  <p id="voice-status"></p>
+
+  <div class="food-list" id="food-list"></div>
+  <p id="no-results" hidden>No food found.</p>
+</section>
+
+<section class="section cart-section" id="cart">
+  <h2 data-en="Your Shopping Cart" data-hi="आपका शॉपिंग कार्ट">Your Shopping Cart</h2>
+
+  <p class="cart-count-text">
+    <span data-en="Items in cart:" data-hi="कार्ट में आइटम:">Items in cart:</span>
+    <strong id="cart-count">0</strong>
+  </p>
+
+  <div class="cart-panel">
+    <div id="cart-items"></div>
+
+    <div class="total-row">
+      <strong data-en="Total Amount" data-hi="कुल राशि">Total Amount</strong>
+      <strong id="cart-total">₹0</strong>
+    </div>
+
+    <input id="customer-name" type="text" placeholder="Enter your name">
+    <input id="customer-phone" type="tel" maxlength="10" inputmode="numeric" placeholder="Enter your 10-digit mobile number">
+
+    <label for="payment-method" data-en="Select Payment Method" data-hi="भुगतान का तरीका चुनें">Select Payment Method</label>
+    <select id="payment-method">
+      <option value="Cash" data-en="Cash Payment (Offline)" data-hi="कैश भुगतान (ऑफलाइन)">Cash Payment (Offline)</option>
+      <option value="Google Pay" data-en="Google Pay (Online)" data-hi="Google Pay (ऑनलाइन)">Google Pay (Online)</option>
+      <option value="PhonePe" data-en="PhonePe (Online)" data-hi="PhonePe (ऑनलाइन)">PhonePe (Online)</option>
+      <option value="Paytm" data-en="Paytm (Online)" data-hi="Paytm (ऑनलाइन)">Paytm (Online)</option>
+    </select>
+
+    <div class="payment-info" id="payment-info">
+      Cash payment: Pay when you receive your order.
+    </div>
+
+    <p class="demo-note">Demo only: Online payments are not processed yet.</p>
+
+    <div class="order-actions">
+      <button id="whatsapp-order" class="main-btn whatsapp-btn"
+        data-en="Order on WhatsApp" data-hi="WhatsApp पर ऑर्डर करें">
+        Order on WhatsApp
+      </button>
+
+      <button id="sms-order" class="main-btn sms-btn"
+        data-en="Order by SMS" data-hi="SMS से ऑर्डर करें">
+        Order by SMS
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="section dashboard" id="dashboard">
+  <h2 data-en="Business Dashboard" data-hi="बिजनेस डैशबोर्ड">Business Dashboard</h2>
+
+  <div class="stats">
+    <div class="stat-card">
+      <h3 data-en="Total Orders" data-hi="कुल ऑर्डर">Total Orders</h3>
+      <strong id="orders-count">0</strong>
+    </div>
+
+    <div class="stat-card">
+      <h3 data-en="Total Sales" data-hi="कुल बिक्री">Total Sales</h3>
+      <strong id="sales-total">₹0</strong>
+    </div>
+  </div>
+
+  <h3 data-en="Recent Orders" data-hi="हाल के ऑर्डर">Recent Orders</h3>
+  <div id="orders-list"></div>
+</section>
+
+<footer>
+  <h2>🥚 EggPoint</h2>
+  <p data-en="Fresh eggs, delicious taste!" data-hi="ताजे अंडे, लाजवाब स्वाद!">Fresh eggs, delicious taste!</p>
+  <p>© <span id="year"></span> EggPoint. All rights reserved.</p>
+</footer>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
